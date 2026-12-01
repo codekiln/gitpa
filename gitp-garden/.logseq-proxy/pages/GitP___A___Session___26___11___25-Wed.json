@@ -1,0 +1,22 @@
+{
+  "body_sha256": "851051c3dabc1f0ddd54de05dbde19bccc0fa55a1b0d08eb5d0bd0087310201b",
+  "declarations": {
+    "logseq-entity": "[[Logseq/Entity/Podcast/Episode/GitP/A]], [[Logseq/Entity/Podcast/Episode]]"
+  },
+  "identity": [
+    "github.com/codekiln/logseq-encode-garden",
+    ".",
+    "GitP/A/Session/26/11/25-Wed"
+  ],
+  "imports": {
+    "github.com/codekiln/logseq-encode-garden::.::GitP/A/Session/26/11/25-Wed": {
+      "files": [
+        "mise-tasks/logseq/entity/podcast/episode/gitp/a/ableton/locators/sync"
+      ],
+      "page": "GitP/A/Session/26/11/25-Wed",
+      "source_graph": "."
+    }
+  },
+  "page": "GitP/A/Session/26/11/25-Wed",
+  "version": 2
+}

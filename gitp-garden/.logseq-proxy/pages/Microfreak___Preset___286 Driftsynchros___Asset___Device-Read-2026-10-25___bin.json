@@ -1,0 +1,20 @@
+{
+  "body_sha256": "b5a7893c4d8a18a827a57b81803e3ca9281af90e316e79cf2245f3ed7258c4ff",
+  "declarations": {
+    "logseq-entity": "[[Logseq/Entity/Asset/B2]]"
+  },
+  "identity": [
+    "github.com/codekiln/logseq-encode-garden",
+    ".",
+    "Microfreak/Preset/286 Driftsynchros/Asset/Device-Read-2026-10-25/bin"
+  ],
+  "imports": {
+    "github.com/codekiln/logseq-encode-garden::.::Microfreak/Preset/286 Driftsynchros/Asset/Device-Read-2026-10-25/bin": {
+      "files": [],
+      "page": "Microfreak/Preset/286 Driftsynchros/Asset/Device-Read-2026-10-25/bin",
+      "source_graph": "."
+    }
+  },
+  "page": "Microfreak/Preset/286 Driftsynchros/Asset/Device-Read-2026-10-25/bin",
+  "version": 2
+}

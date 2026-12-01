@@ -1,5 +1,5 @@
 {
-  "body_sha256": "8e3dfebe16b35c063c64c66ef3abc859c4ee3580d48c132098b53b02dbea16f1",
+  "body_sha256": "d35f1d8bb6c70c289570282101052f48edaa4d7316be250128512eaf25728e0c",
   "declarations": {
     "logseq-entity": "[[Logseq/Entity/Preset/Synth/Microfreak]]"
   },
@@ -8,7 +8,13 @@
     ".",
     "Microfreak/Preset/286 Driftsynchros"
   ],
-  "imports": {},
+  "imports": {
+    "github.com/codekiln/logseq-encode-garden::.::Microfreak/Preset/286 Driftsynchros": {
+      "files": [],
+      "page": "Microfreak/Preset/286 Driftsynchros",
+      "source_graph": "."
+    }
+  },
   "page": "Microfreak/Preset/286 Driftsynchros",
   "version": 2
 }
