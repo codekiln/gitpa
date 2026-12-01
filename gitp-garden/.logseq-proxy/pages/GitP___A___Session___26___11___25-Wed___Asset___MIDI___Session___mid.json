@@ -1,0 +1,20 @@
+{
+  "body_sha256": "271e1d146c538267ca9e9031cb421b848c5793aaadc2edea6bee3718a907b04f",
+  "declarations": {
+    "logseq-entity": "[[Logseq/Entity/Asset/B2]]"
+  },
+  "identity": [
+    "github.com/codekiln/logseq-encode-garden",
+    ".",
+    "GitP/A/Session/26/11/25-Wed/Asset/MIDI/Session/mid"
+  ],
+  "imports": {
+    "github.com/codekiln/logseq-encode-garden::.::GitP/A/Session/26/11/25-Wed/Asset/MIDI/Session/mid": {
+      "files": [],
+      "page": "GitP/A/Session/26/11/25-Wed/Asset/MIDI/Session/mid",
+      "source_graph": "."
+    }
+  },
+  "page": "GitP/A/Session/26/11/25-Wed/Asset/MIDI/Session/mid",
+  "version": 2
+}

@@ -1,0 +1,20 @@
+{
+  "body_sha256": "60157a908011248816b2e4e7cbc14d025e5688a20bb030293de2a699c673c58b",
+  "declarations": {
+    "logseq-entity": "[[Logseq/Entity/Asset/B2]]"
+  },
+  "identity": [
+    "github.com/codekiln/logseq-encode-garden",
+    ".",
+    "Microfreak/Preset/259 Infini Pad/Asset/Device-Read-2026-10-25/bin"
+  ],
+  "imports": {
+    "github.com/codekiln/logseq-encode-garden::.::Microfreak/Preset/259 Infini Pad/Asset/Device-Read-2026-10-25/bin": {
+      "files": [],
+      "page": "Microfreak/Preset/259 Infini Pad/Asset/Device-Read-2026-10-25/bin",
+      "source_graph": "."
+    }
+  },
+  "page": "Microfreak/Preset/259 Infini Pad/Asset/Device-Read-2026-10-25/bin",
+  "version": 2
+}
