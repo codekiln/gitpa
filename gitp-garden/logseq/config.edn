@@ -304,6 +304,10 @@
  ;; The icon is cropped from the podcast artwork. Logseq ignores the key.
  :lsg/install {:name "Ghost in the Patch" :short-name "GitP" :icon "assets/app-icon.png"}
 
+ ;; Browser-tab icons, cut from the podcast artwork around the character's head and ears.
+ ;; The touch icon replaces the app icon on an iOS Home Screen bookmark. Logseq ignores the key.
+ :lsg/favicon {:png "assets/favicon/favicon-32.png" :ico "assets/favicon/favicon.ico" :apple-touch-icon "assets/favicon/apple-touch-icon.png"}
+
  ;; Graph view configuration.
  ;; Example usage:
  ;; :graph/settings
