@@ -50,8 +50,8 @@ jobs:
       # Agents install each new release without asking codekiln first.
       - name: Install released Logseq Gardener
         env:
-          GARDENER_VERSION: v0.0.108
-          GARDENER_SHA256: d6c08556d7527db105b26e5651ba7982b8e22f8b3e5b04dec42752153256e6bb
+          GARDENER_VERSION: v0.0.121
+          GARDENER_SHA256: 3701822daa246662e140bc4f095fbb23858397bdb7cf32f2868f899769c2db5c
           GARDENER_TARGET: x86_64-unknown-linux-gnu
         run: |
           archive="logseq-gardener-$GARDENER_TARGET.tar.xz"
