@@ -3,9 +3,8 @@
 [global]
 # Logseq writes pages and journals as tab-indented outlines, not CommonMark. rumdl reports that
 # format as errors and its fixes break pages, so it skips them. Other Markdown, such as
-# README.md and docs/, is still checked. rumdl resolves these patterns against the repository
-# root and does not read a .rumdl.toml inside gitp-garden/ when run from the root, so the
-# config lives here with the graph's folder in each pattern.
+# README.md and docs/, is still checked. Patterns resolve against the repository root, so each
+# names the graph's folder.
 exclude = ["gitp-garden/pages/**", "gitp-garden/journals/**"]
 # Skip those files when they are named on the command line too, not only in directory scans.
 force-exclude = true
