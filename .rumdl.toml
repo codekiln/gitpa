@@ -1,12 +1,12 @@
-# rumdl config for gitpa, whose Logseq graph lives in gitp-garden/.
+# rumdl config for this repository, whose Logseq graph lives in gitp-garden/. A project
+# .rumdl.toml replaces the user config, so its one setting that still applies is repeated here.
 
 [global]
 # Logseq writes pages and journals as tab-indented outlines, not CommonMark. rumdl reports that
 # format as errors and its fixes break pages, so it skips them. Other Markdown, such as
-# README.md and docs/, is still checked. Patterns resolve against the repository root, so each
-# names the graph's folder.
+# README.md, is still checked. Patterns resolve against the repository root, not this file.
 exclude = ["gitp-garden/pages/**", "gitp-garden/journals/**"]
 # Skip those files when they are named on the command line too, not only in directory scans.
 force-exclude = true
-# Paragraphs stay on one physical line; this file replaces the user config that turns MD013 off.
+# Paragraphs stay on one physical line.
 disable = ["MD013"]
